@@ -1,0 +1,62 @@
+[
+ {
+  "q": 2,
+  "k": 4,
+  "D": 3,
+  "a": 1,
+  "M": 6,
+  "families": 5005,
+  "ok": 5005,
+  "kind": "all"
+ },
+ {
+  "q": 2,
+  "k": 5,
+  "D": 4,
+  "a": 1,
+  "M": 6,
+  "families": 736281,
+  "ok": 736281,
+  "kind": "all"
+ },
+ {
+  "q": 2,
+  "k": 6,
+  "D": 5,
+  "a": 2,
+  "M": 14,
+  "families": 15,
+  "ok": 15,
+  "kind": "threshold family minus one"
+ },
+ {
+  "q": 2,
+  "k": 6,
+  "D": 5,
+  "a": 2,
+  "M": 14,
+  "families": 2000,
+  "ok": 2000,
+  "kind": "random"
+ },
+ {
+  "q": 3,
+  "k": 5,
+  "D": 4,
+  "a": 1,
+  "M": 12,
+  "families": 13,
+  "ok": 13,
+  "kind": "threshold family minus one"
+ },
+ {
+  "q": 3,
+  "k": 5,
+  "D": 4,
+  "a": 1,
+  "M": 12,
+  "families": 2000,
+  "ok": 2000,
+  "kind": "random"
+ }
+]

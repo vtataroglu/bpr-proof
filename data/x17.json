@@ -1,0 +1,65 @@
+{
+ "formula_checked": true,
+ "tie": [
+  {
+   "g0": 1,
+   "risk": 0.0021706421598747163,
+   "traffic": 0.0534172
+  },
+  {
+   "g0": 2,
+   "risk": 0.0021706421598747163,
+   "traffic": 0.0607072
+  },
+  {
+   "g0": 3,
+   "risk": 0.0021706421598747163,
+   "traffic": 0.0811192
+  }
+ ],
+ "tie_choice": 1,
+ "grid_points": 4104,
+ "grid_changed": 1095,
+ "x3_cells": {
+  "old": [
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8
+  ],
+  "new": [
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8
+  ],
+  "same_multiset": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "same": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ]
+ }
+}
